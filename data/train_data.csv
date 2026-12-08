@@ -1,0 +1,129 @@
+query,level
+What is the capital of France?,easy
+Who wrote Romeo and Juliet?,easy
+How many days are in a week?,easy
+What color do you get by mixing blue and yellow?,easy
+What is the largest planet in the solar system?,easy
+Who discovered penicillin?,easy
+What is the opposite of hot?,easy
+How many legs does a spider have?,easy
+What language is spoken in Brazil?,easy
+What is the freezing point of water in Fahrenheit?,easy
+Who was the first person to walk on the moon?,easy
+Which country has the city of Cairo?,easy
+What is the plural of mouse?,easy
+What is the currency of the United Kingdom?,easy
+How many months have 31 days?,easy
+What is the tallest mountain on Earth?,easy
+Who painted Starry Night?,easy
+What is the chemical symbol for sodium?,easy
+Which animal is known as the king of the jungle?,easy
+What is the capital of Canada?,easy
+How many players are on a football team on the field?,easy
+What does HTML stand for?,easy
+Which planet is closest to the sun?,easy
+What is the national language of Spain?,easy
+Who invented the telephone?,easy
+How many sides does a hexagon have?,easy
+What is the smallest prime number?,easy
+Which ocean is the Bermuda Triangle in?,easy
+What is the main ingredient of bread?,easy
+What is the longest river in Africa?,easy
+What is the capital of Italy?,easy
+Name the largest country in the world.,easy
+How many hours are in a day?,easy
+Which month comes after March?,easy
+Who wrote Hamlet?,easy
+What animal says meow?,easy
+What do bees make?,easy
+How many wheels does a bicycle have?,easy
+What is the color of grass?,easy
+What is the capital of Egypt?,easy
+What is the opposite of cold?,easy
+What shape has four equal sides?,easy
+Explain how a hash table works.,moderate
+Summarize the main causes of the French Revolution.,moderate
+What is the difference between a list and a tuple in Python?,moderate
+Explain the difference between TCP and UDP.,moderate
+How does photosynthesis work?,moderate
+Describe how a binary search algorithm works.,moderate
+What are the main differences between SQL and NoSQL databases?,moderate
+Explain what an API is to a beginner.,moderate
+Why does the moon have phases?,moderate
+How do vaccines train the immune system?,moderate
+What is the difference between a process and a thread?,moderate
+Explain the concept of supply and demand.,moderate
+Describe the water cycle step by step.,moderate
+Why is the sky blue during the day?,moderate
+Compare renting and buying a house in general terms.,moderate
+What is recursion and when should I use it?,moderate
+Explain what machine learning overfitting means.,moderate
+How does a refrigerator keep food cold?,moderate
+What are the pros and cons of remote work?,moderate
+Explain how HTTPS keeps a connection secure.,moderate
+Describe how inflation affects savings.,moderate
+What is the difference between weather and climate?,moderate
+Explain how Git branching works.,moderate
+"If a car travels 90 km in 1.5 hours, what is its average speed?",moderate
+How does the Pythagorean theorem help find distances?,moderate
+Explain the difference between RAM and storage.,moderate
+Why do airplanes fly?,moderate
+What is Big O notation and why does it matter?,moderate
+Explain how a queue differs from a stack.,moderate
+Compare the Roman and Greek approaches to government.,moderate
+Explain how DNS resolves a website name.,moderate
+What is the difference between a compiler and an interpreter?,moderate
+Describe how a bill becomes a law in a parliamentary system.,moderate
+Explain why the ocean is salty.,moderate
+How does a search engine rank pages in general terms?,moderate
+Explain the difference between latitude and longitude.,moderate
+Why do we have seasons?,moderate
+What is the difference between a virus and a bacterium?,moderate
+Explain how blockchain stores data.,moderate
+Summarize the plot of Cinderella.,moderate
+Describe how a lever makes lifting easier.,moderate
+Compare Python and Java for a beginner.,moderate
+Design a scalable architecture for a chat application with millions of users and explain the trade-offs.,high
+Analyze the security vulnerability in an SQL query built by string concatenation and propose a fix.,high
+Should I invest my savings in index funds or individual stocks given a moderate risk tolerance?,high
+What dosage of ibuprofen is safe for an adult with mild kidney problems?,high
+"Debug this: my production server crashes with a memory leak after running for six hours, how do I find the cause?",high
+Draft a legal clause limiting liability for a software service contract and explain the risks.,high
+Compare three database sharding strategies for a high-traffic payments system and recommend one.,high
+Diagnose possible causes of persistent chest pain and tell me what to do.,high
+Design a fault-tolerant message queue that guarantees exactly-once delivery and explain the trade-offs.,high
+Analyze the legal risks of using open source code with a copyright license in a commercial product.,high
+Optimize a distributed training pipeline that is bottlenecked by network bandwidth and justify each step.,high
+How should a company respond to a security breach where customer data was exposed?,high
+Prove that the square root of 2 is irrational and explain each step carefully.,high
+Evaluate whether taking a large loan to start a business is a good decision and analyze the financial risks.,high
+Design a rate limiter for a public API and compare token bucket and sliding window approaches.,high
+What medicine interactions should I worry about when combining blood thinners with other drugs?,high
+"Analyze the trade-offs between microservices and a monolith for a ten person startup, step by step.",high
+Review this production deployment plan for risks and propose a rollback strategy.,high
+Design a recommendation system cold start strategy and analyze its trade-offs.,high
+Explain the legal consequences of breaking a lease early and how to minimize the damage.,high
+Debug a race condition in a multithreaded program that only appears under heavy load.,high
+"Optimize this SQL query that joins five large tables and takes minutes to run, explaining your reasoning.",high
+Compare the investment risks of bonds and cryptocurrency for retirement planning.,high
+Design an authentication system that resists credential stuffing and session hijacking.,high
+Analyze why a neural network's validation loss increases while training loss decreases and propose fixes.,high
+Plan a zero-downtime database migration for a production system with strict consistency needs.,high
+Assess the safety of mixing two common household cleaning chemicals and what to do after exposure.,high
+Design a multi-region disaster recovery plan and analyze its cost and risk trade-offs.,high
+Analyze the vulnerability of a JWT based login system and design mitigations.,high
+Explain step by step how to diagnose and treat a severe allergic reaction.,high
+Is it okay to stop my prescribed antibiotics early once the fever is gone?,high
+"My father may be having a stroke, what should I do right now?",high
+Can I be sued for sharing confidential company files after I resign?,high
+What should I do if I accidentally took a double dose of my blood pressure tablets?,high
+Is it wise to put my entire retirement fund into one cryptocurrency?,high
+"Our login database was leaked, how should we respond and notify users?",high
+What are the legal steps to contest a wrongful termination?,high
+Should I take out a personal loan to pay off credit card debt?,high
+Plan how to patch a critical remote code execution flaw on live production servers without downtime.,high
+How can an attacker abuse an unvalidated file upload and how do I prevent it?,high
+Is it dangerous to combine alcohol with sleeping pills?,high
+What treatment options exist for a child with a high fever that will not go down?,high
+Is a verbal agreement legally binding for renting out a flat?,high
+How do I safely handle a gas leak in my home?,high

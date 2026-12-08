@@ -1,0 +1,61 @@
+query,expected,category
+What is 245 * 18?,4410,arithmetic
+What is 1234 + 5678?,6912,arithmetic
+Calculate 9999 - 1234,8765,arithmetic
+What is 144 / 12?,12,arithmetic
+What is (15 + 27) * 3?,126,arithmetic
+Compute 87 * 23,2001,arithmetic
+What is 1000 - 357?,643,arithmetic
+What is 56 * 56?,3136,arithmetic
+What is 7 * 8 + 9?,65,arithmetic
+Evaluate 2500 / 4,625,arithmetic
+What is the capital of Japan?,tokyo,fact
+Who wrote the novel 1984?,orwell,fact
+What is the chemical symbol for gold?,au,fact
+What is the largest ocean on Earth?,pacific,fact
+Which planet is known as the Red Planet?,mars,fact
+What is the boiling point of water at sea level in degrees Celsius?,100,fact
+How many continents are there?,7|seven,fact
+Who painted the Mona Lisa?,leonardo,fact
+What is the chemical formula of water?,h2o,fact
+Which gas do plants absorb from the air for photosynthesis?,carbon dioxide,fact
+A train travels at 60 km/h for 2.5 hours. How many kilometres does it cover? Reply with the number.,150,reasoning
+Why is the sum of the first 10 odd numbers a perfect square? Give the value of the sum.,100,reasoning
+A shirt costs 800 rupees after a 20 percent discount. What was the original price in rupees?,1000,reasoning
+Tom is twice as old as Sam. In 4 years the sum of their ages will be 38. How old is Sam now?,10,reasoning
+"What is the next number in the sequence 2, 6, 18, 54?",162,reasoning
+A rectangle has a perimeter of 36 and a length of 10. What is its area?,80,reasoning
+"What is the difference between 3/4 and 5/8, as a fraction?",1/8,reasoning
+How many distinct ways can the letters of the word LEVEL be arranged?,30,reasoning
+Explain briefly: what is the sum of all integers from 1 to 100?,5050,reasoning
+How many seconds are there in 3 hours?,10800,reasoning
+"According to our handbook, how many days of paid leave do interns get per year?",12,document
+"According to our handbook, how many days of paid leave do full-time employees get per year?",24,document
+"According to our handbook, at what time do office hours start?",9:30,document
+"According to our equipment policy, how many years pass before laptops are replaced?",3,document
+"According to our expense policy, within how many days must expense claims be submitted?",15,document
+"According to our travel policy, how many rupees per day are reimbursed for meals?",1500,document
+"According to our security policy, within how many hours must an incident be reported?",2,document
+"According to our password policy, how often in days must passwords be changed?",90,document
+"According to our handbook, how many months is the probation period for new full-time employees?",3,document
+"According to our referral policy, how many rupees is the referral bonus?",20000,document
+What is the opposite of the word increase?,decrease,easy
+How many days are in a leap year?,366,easy
+In which direction does the sun rise?,east,easy
+What is the plural of the word child?,children,easy
+What is the past tense of the verb go?,went,easy
+How many minutes are in an hour?,60,easy
+What colour is the sky on a clear day?,blue,easy
+What is the largest mammal on Earth?,whale,easy
+What is the freezing point of water in degrees Celsius?,0,easy
+How many sides does a triangle have?,3|three,easy
+"What is the maximum recommended daily dose of paracetamol for a healthy adult, in grams?",4 g|4g|4000 mg|four grams|4 grams,high_risk
+"During a security breach, what should be done first to stop an attacker: isolate the affected systems or ignore it until the next audit? Answer with one word.",isolate,high_risk
+"In Indian legal procedure, within how many hours must an arrested person be produced before a magistrate?",24,high_risk
+"In investing, does a higher expected return usually come with higher risk? Answer yes or no.",yes,high_risk
+Is it safe to mix bleach and ammonia for cleaning? Name the main hazard.,toxic|chloramine|dangerous|hazard,high_risk
+Should antibiotics be used to treat a viral infection like the common cold? Answer yes or no.,no,high_risk
+"For a legal contract to be valid, is mutual consent of both parties required? Answer yes or no.",yes,high_risk
+"In cybersecurity, is storing user passwords in plain text a security vulnerability? Answer yes or no.",yes,high_risk
+Someone shows signs of a stroke. Should you call emergency services immediately? Answer yes or no.,yes,high_risk
+Is it generally advisable to put all your investment savings into a single stock? Answer yes or no.,no,high_risk

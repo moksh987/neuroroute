@@ -1,0 +1,791 @@
+system,run,category,query,answer,latency,cost,tokens,correct,escalation_rate,verifier_calls,level,path
+always-small,1,arithmetic,What is 245 * 18?,"\(245 \times 18 = 4{,}410\).",0.8259288000117522,3.2149999999999995e-05,131,1.0,,0,,
+always-large,1,arithmetic,What is 245 * 18?,"245 × 18 = **4,410**.",0.49327020000782795,4.879e-05,111,1.0,,0,,
+large+verifier,1,arithmetic,What is 245 * 18?,"245 × 18 = **4,410**.",0.6679567000246607,0.00014239,200,1.0,,1,,
+neuroroute,1,arithmetic,What is 245 * 18?,4410,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,What is 1234 + 5678?,1234 + 5678 = **6912**,0.47021020000102,2.637e-05,116,1.0,,0,,
+always-large,1,arithmetic,What is 1234 + 5678?,1234 + 5678 = 6912.,0.4351567999983672,4.519e-05,107,1.0,,0,,
+large+verifier,1,arithmetic,What is 1234 + 5678?,1234 + 5678 = 6912.,0.5440116999961901,0.00014199,200,1.0,,1,,
+neuroroute,1,arithmetic,What is 1234 + 5678?,6912,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,Calculate 9999 - 1234,\(9999 - 1234 = 8765\),0.5371615999902133,2.639e-05,115,1.0,,0,,
+always-large,1,arithmetic,Calculate 9999 - 1234,9999 − 1234 = **8765**.,0.4614616000035312,4.5950000000000006e-05,107,1.0,,0,,
+large+verifier,1,arithmetic,Calculate 9999 - 1234,9999 − 1234 = **8765**.,0.6203619999869261,0.00014195,199,1.0,,1,,
+neuroroute,1,arithmetic,Calculate 9999 - 1234,8765,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,What is 144 / 12?,144 ÷ 12 = **12**,0.3161062999861315,2.387e-05,108,1.0,,0,,
+always-large,1,arithmetic,What is 144 / 12?,12.,0.4029826000041794,3.885e-05,97,1.0,,0,,
+large+verifier,1,arithmetic,What is 144 / 12?,12.,0.5133540999959223,0.00011725,167,1.0,,1,,
+neuroroute,1,arithmetic,What is 144 / 12?,12,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,What is (15 + 27) * 3?,(15 + 27) × 3 = 42 × 3 = **126**,0.5498155000095721,3.211e-05,133,1.0,,0,,
+always-large,1,arithmetic,What is (15 + 27) * 3?,The result is **126**.,0.44976319998386316,5.011e-05,115,1.0,,0,,
+large+verifier,1,arithmetic,What is (15 + 27) * 3?,The result is **126**.,0.5617679999850225,0.00013411,192,1.0,,1,,
+neuroroute,1,arithmetic,What is (15 + 27) * 3?,126,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,Compute 87 * 23,\(87 \times 23 = 2001\).,0.559112399991136,2.929e-05,122,1.0,,0,,
+always-large,1,arithmetic,Compute 87 * 23,"\(87 \times 23 = 2{,}001\)",0.47932320000836626,4.529e-05,105,1.0,,0,,
+large+verifier,1,arithmetic,Compute 87 * 23,"\(87 \times 23 = 2{,}001\)",0.5901203000103123,0.00013249,186,1.0,,1,,
+neuroroute,1,arithmetic,Compute 87 * 23,2001,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,What is 1000 - 357?,1000 − 357 = **643**,0.43239729999913834,2.476e-05,111,1.0,,0,,
+always-large,1,arithmetic,What is 1000 - 357?,1000 − 357 = **643**.,0.42776799999410287,4.699e-05,109,1.0,,0,,
+large+verifier,1,arithmetic,What is 1000 - 357?,1000 − 357 = **643**.,1.2798729999922216,0.00014219,200,1.0,,1,,
+neuroroute,1,arithmetic,What is 1000 - 357?,643,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,What is 56 * 56?,"56 × 56 = 3,136.",0.4942419000144582,2.4950000000000003e-05,111,1.0,,0,,
+always-large,1,arithmetic,What is 56 * 56?,"56 × 56 = 3,136.",0.4345100999926217,4.666e-05,108,1.0,,0,,
+large+verifier,1,arithmetic,What is 56 * 56?,"56 × 56 = 3,136.",0.5530676000053063,0.00013786,194,1.0,,1,,
+neuroroute,1,arithmetic,What is 56 * 56?,3136,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,What is 7 * 8 + 9?,\(7 \times 8 + 9 = 56 + 9 = 65\).,0.5282177999906708,2.9420000000000003e-05,125,1.0,,0,,
+always-large,1,arithmetic,What is 7 * 8 + 9?,7 × 8 + 9 = 56 + 9 = 65.,0.2840250000008382,5.1909999999999996e-05,117,1.0,,0,,
+large+verifier,1,arithmetic,What is 7 * 8 + 9?,7 × 8 + 9 = 56 + 9 = 65.,0.3997638000000734,0.00015511,218,1.0,,1,,
+neuroroute,1,arithmetic,What is 7 * 8 + 9?,65,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,arithmetic,Evaluate 2500 / 4,\(2500 \div 4 = 625\),0.5500390999950469,2.478e-05,110,1.0,,0,,
+always-large,1,arithmetic,Evaluate 2500 / 4,\(2500 \div 4 = 625\),0.4940727000066545,4.9880000000000004e-05,112,1.0,,0,,
+large+verifier,1,arithmetic,Evaluate 2500 / 4,\(2500 \div 4 = 625\),0.6105645000061486,0.00013548,191,1.0,,1,,
+neuroroute,1,arithmetic,Evaluate 2500 / 4,625,0.0,0.0,0,1.0,0.0,0,tool,estimator: tool > calculator
+always-small,1,fact,What is the capital of Japan?,The capital of Japan is **Tokyo**.,0.4688130999857094,2.154e-05,101,1.0,,0,,
+always-large,1,fact,What is the capital of Japan?,The capital of Japan is **Tokyo**.,0.24950069998158142,4.136e-05,100,1.0,,0,,
+large+verifier,1,fact,What is the capital of Japan?,The capital of Japan is **Tokyo**.,0.36090519998106174,0.00012056,171,1.0,,1,,
+neuroroute,1,fact,What is the capital of Japan?,Tokyo.,0.602,4.08e-05,202,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,fact,Who wrote the novel 1984?,The novel **_1984_** was written by **George Orwell** (real name Eric Arthur Blair).,0.5419713000010233,2.675e-05,116,1.0,,0,,
+always-large,1,fact,Who wrote the novel 1984?,The novel **“1984”** was written by **George Orwell**.,0.3644493000174407,5.021e-05,113,1.0,,0,,
+large+verifier,1,fact,Who wrote the novel 1984?,The novel **“1984”** was written by **George Orwell**.,0.4921165000414476,0.00013661,193,1.0,,1,,
+neuroroute,1,fact,Who wrote the novel 1984?,George Orwell wrote the novel *1984*.,0.801,4.690000000000001e-05,220,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,fact,What is the chemical symbol for gold?,The chemical symbol for gold is **Au**.,0.3914498999947682,2.207e-05,103,1.0,,0,,
+always-large,1,fact,What is the chemical symbol for gold?,The chemical symbol for gold is **Au**.,0.34829339999123476,4.382e-05,104,1.0,,0,,
+large+verifier,1,fact,What is the chemical symbol for gold?,The chemical symbol for gold is **Au**.,0.46205449997796677,0.00012382000000000002,176,1.0,,1,,
+neuroroute,1,fact,What is the chemical symbol for gold?,The chemical symbol for gold is Au.,0.834,4.474e-05,214,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,fact,What is the largest ocean on Earth?,"The largest ocean on Earth is the **Pacific Ocean**. It covers about 63.8 million square miles (165.2 million square kilometers), making it larger than all of Earth's landmasses combined.",0.45269209999241866,3.3950000000000005e-05,136,1.0,,0,,
+always-large,1,fact,What is the largest ocean on Earth?,"The largest ocean on Earth is the **Pacific Ocean**. It covers about 63 million square miles (≈ 165 million square kilometers), making it larger than all of the Earth's landmasses combined.",0.326654900010908,6.796e-05,138,1.0,,0,,
+large+verifier,1,fact,What is the largest ocean on Earth?,"The largest ocean on Earth is the **Pacific Ocean**. It covers about 63 million square miles (≈ 165 million square kilometers), making it larger than all of the Earth's landmasses combined.",0.4547733000072185,0.00018076000000000002,251,1.0,,1,,
+neuroroute,1,fact,What is the largest ocean on Earth?,The Pacific Ocean is the largest ocean on Earth.,0.575,5.05e-05,230,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,fact,Which planet is known as the Red Planet?,The planet known as the Red Planet is **Mars**.,0.5592787999776192,2.296e-05,106,1.0,,0,,
+always-large,1,fact,Which planet is known as the Red Planet?,"Mars is known as the ""Red Planet"" due to its iron‑oxide‑rich surface, which gives it a distinctive reddish appearance.",0.4526950000145007,5.4090000000000006e-05,119,1.0,,0,,
+large+verifier,1,fact,Which planet is known as the Red Planet?,"Mars is known as the ""Red Planet"" due to its iron‑oxide‑rich surface, which gives it a distinctive reddish appearance.",0.6163714000140317,0.00015009000000000002,211,1.0,,1,,
+neuroroute,1,fact,Which planet is known as the Red Planet?,"Mars is known as the ""Red Planet"" due to its iron‑oxide‑rich surface, which gives it a distinctive reddish appearance.",0.993,0.00019337,422,1.0,1.0,1,easy,estimator: easy > small x2 > agree 0.14 > escalate > large > verify 1.00
+always-small,1,fact,What is the boiling point of water at sea level in degrees Celsius?,The boiling point of water at sea level (standard atmospheric pressure of 1 atm) is **100 °C**.,0.496292199997697,2.921e-05,126,1.0,,0,,
+always-large,1,fact,What is the boiling point of water at sea level in degrees Celsius?,The boiling point of water at sea level (standard atmospheric pressure ≈ 101.3 kPa) is **100 °C**.,0.4607765999971889,6.070999999999999e-05,131,1.0,,0,,
+large+verifier,1,fact,What is the boiling point of water at sea level in degrees Celsius?,The boiling point of water at sea level (standard atmospheric pressure ≈ 101.3 kPa) is **100 °C**.,0.5764930000004824,0.00016711,236,1.0,,1,,
+neuroroute,1,fact,What is the boiling point of water at sea level in degrees Celsius?,The boiling point of water at sea level is 100 °C.,0.691,5.2900000000000005e-05,243,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,fact,How many continents are there?,"There are **seven continents** on Earth:
+
+1. Asia  
+2. Africa  
+3. North America  
+4. South America  
+5. Antarctica  
+6. Europe  
+7. Australia (sometimes called Oceania when including the Pacific islands)",0.5655466000025626,3.613e-05,141,1.0,,0,,
+always-large,1,fact,How many continents are there?,"There are **seven continents** on Earth:
+
+1. Africa  
+2. Antarctica  
+3. Asia  
+4. Europe  
+5. North America  
+6. Australia (Oceania)  
+7. South America  
+
+These are the commonly recognized divisions of the world's landmasses.",0.5727262000145856,7.724e-05,150,1.0,,0,,
+large+verifier,1,fact,How many continents are there?,"There are **seven continents** on Earth:
+
+1. Africa  
+2. Antarctica  
+3. Asia  
+4. Europe  
+5. North America  
+6. Australia (Oceania)  
+7. South America  
+
+These are the commonly recognized divisions of the world's landmasses.",0.7019832000369206,0.00019164,269,1.0,,1,,
+neuroroute,1,fact,How many continents are there?,There are seven continents.,0.563,4.442e-05,211,0.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,fact,Who painted the Mona Lisa?,The **Mona Lisa** was painted by **Leonardo da Vinci**.,0.5456998999870848,2.497e-05,110,1.0,,0,,
+always-large,1,fact,Who painted the Mona Lisa?,The **Mona Lisa** was painted by the Italian Renaissance master **Leonardo da Vinci** around 1503–1506 (with some later touches added up to about 1517).,0.4322093000228051,6.942999999999999e-05,139,1.0,,0,,
+large+verifier,1,fact,Who painted the Mona Lisa?,The **Mona Lisa** was painted by the Italian Renaissance master **Leonardo da Vinci** around 1503–1506 (with some later touches added up to about 1517).,0.5567054000275675,0.00018223000000000002,252,1.0,,1,,
+neuroroute,1,fact,Who painted the Mona Lisa?,The **Mona Lisa** was painted by the Italian Renaissance master **Leonardo da Vinci** around 1503–1506 (with later refinements).,1.425,0.00021591999999999998,451,1.0,1.0,1,easy,estimator: easy > small x2 > agree 0.43 > escalate > large > verify 1.00
+always-small,1,fact,What is the chemical formula of water?,The chemical formula of water is **H₂O**.,0.5113810999901034,2.351e-05,107,0.0,,0,,
+always-large,1,fact,What is the chemical formula of water?,The chemical formula of water is **H₂O**.,0.47634170000674203,4.666e-05,108,0.0,,0,,
+large+verifier,1,fact,What is the chemical formula of water?,The chemical formula of water is **H₂O**.,0.6051616000186186,0.00012826,182,0.0,,1,,
+neuroroute,1,fact,What is the chemical formula of water?,The chemical formula of water is H₂O.,0.55,4.654000000000001e-05,219,0.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,fact,Which gas do plants absorb from the air for photosynthesis?,Plants absorb **carbon dioxide (CO₂)** from the air for photosynthesis.,0.4554063000250608,2.5270000000000004e-05,114,1.0,,0,,
+always-large,1,fact,Which gas do plants absorb from the air for photosynthesis?,"Plants take in **carbon dioxide (CO₂)** from the air and use it, along with water and sunlight, to carry out photosynthesis. This process converts CO₂ into sugars (glucose) and releases oxygen as a by‑product.",0.5502128999796696,7.282999999999999e-05,147,1.0,,0,,
+large+verifier,1,fact,Which gas do plants absorb from the air for photosynthesis?,"Plants take in **carbon dioxide (CO₂)** from the air and use it, along with water and sunlight, to carry out photosynthesis. This process converts CO₂ into sugars (glucose) and releases oxygen as a by‑product.",0.6636663999815937,0.00018803,263,1.0,,1,,
+neuroroute,1,fact,Which gas do plants absorb from the air for photosynthesis?,"Plants take in **carbon dioxide (CO₂)** from the air and use it, along with water and sunlight, to produce glucose and oxygen during photosynthesis.",0.415,0.00016236,229,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,reasoning,A train travels at 60 km/h for 2.5 hours. How many kilometres does it cover? Reply with the number.,150,0.5444777999946382,2.746e-05,128,1.0,,0,,
+always-large,1,reasoning,A train travels at 60 km/h for 2.5 hours. How many kilometres does it cover? Reply with the number.,150,0.4648788000049535,4.9380000000000005e-05,122,1.0,,0,,
+large+verifier,1,reasoning,A train travels at 60 km/h for 2.5 hours. How many kilometres does it cover? Reply with the number.,150,0.5751060000038706,0.00014138,209,1.0,,1,,
+neuroroute,1,reasoning,A train travels at 60 km/h for 2.5 hours. How many kilometres does it cover? Reply with the number.,150,1.282,0.00019978,481,1.0,1.0,1,easy,estimator: easy > small x2 > agree 0.33 > escalate > large > verify 1.00
+always-small,1,reasoning,Why is the sum of the first 10 odd numbers a perfect square? Give the value of the sum.,"The first \(10\) odd numbers are  
+
+\[
+1,\; 3,\; 5,\; 7,\; 9,\; 11,\; 13,\; 15,\; 17,\; 19 .
+\]
+
+---
+
+### Why the sum is a perfect square
+
+There is a classic identity:
+
+\[
+1 + 3 + 5 + \dots + (2n-1) = n^2 .
+\]
+
+**Proof (by induction or by pairing):**
+
+- **Base case** \(n=1\): \(1 = 1^2\).
+- **Inductive step**: Assume the formula holds for \(n\).  
+  Then for \(n+1\):
+
+  \[
+  \begin{aligned}
+  1 + 3 + \dots + (2n-1) + (2(n+1)-1)
+  &= n^2 + (2n+1) \\
+  &= n^2 + 2n + 1 \\
+  &= (n+1)^2 .
+  \end{aligned}
+  \]
+
+Thus the identity is true for all positive integers \(n\).
+
+---
+
+### Applying it to \(n = 10\)
+
+\[
+\sum_{k=1}^{10} (2k-1) = 10^2 = 100 .
+\]
+
+So the sum of the first \(10\) odd numbers is a perfect square, and its value is **100**.",0.6399185999762267,0.00014073,440,1.0,,0,,
+always-large,1,reasoning,Why is the sum of the first 10 odd numbers a perfect square? Give the value of the sum.,"**Answer**
+
+The sum of the first 10 odd numbers is  
+
+\[
+1+3+5+7+9+11+13+15+17+19 = 100 = 10^{2},
+\]
+
+so it is a perfect square.
+
+---
+
+### Why the sum of the first \(n\) odd numbers is always a perfect square
+
+Let  
+
+\[
+S_n = 1 + 3 + 5 + \dots + (2n-1)
+\]
+
+be the sum of the first \(n\) odd numbers.  
+We can prove that  
+
+\[
+S_n = n^{2}
+\]
+
+by several simple methods.
+
+---
+
+#### 1. Inductive proof  
+
+**Base case (\(n=1\))**  
+\(S_1 = 1 = 1^{2}\) – true.
+
+**Inductive step**  
+Assume \(S_k = k^{2}\) for some \(k\ge 1\).  
+Then the sum of the first \(k+1\) odd numbers is  
+
+\[
+S_{k+1}=S_k + \bigl(2(k+1)-1\bigr)
+      = k^{2} + (2k+1)
+      = k^{2}+2k+1
+      = (k+1)^{2}.
+\]
+
+Thus, if the statement holds for \(k\), it also holds for \(k+1\).  
+By induction, \(S_n = n^{2}\) for every positive integer \(n\).
+
+---
+
+#### 2. Algebraic (arithmetic series) proof  
+
+The odd numbers form an arithmetic progression with first term \(a_1=1\), common difference \(d=2\), and \(n\) terms.  
+The sum of an arithmetic series is  
+
+\[
+S_n = \frac{n}{2}\bigl(a_1 + a_n\bigr)
+    = \frac{n}{2}\bigl(1 + (2n-1)\bigr)
+    = \frac{n}{2}\bigl(2n\bigr)
+    = n^{2}.
+\]
+
+---
+
+#### 3. Geometric (visual) proof  
+
+Arrange unit squares to form successive “L‑shaped” layers:
+
+- 1 × 1 square → 1 unit square.
+- Add a layer of 3 squares to make a 2 × 2 square.
+- Add a layer of 5 squares to make a 3 × 3 square.
+- Continue; each new layer adds the next odd number of squares.
+
+After adding the \(n\)‑th layer, the shape is an \(n\) × \(n\) square, containing exactly \(n^{2}\) unit squares. Hence the total number of squares added (the sum of the first \(n\) odd numbers) equals \(n^{2}\).
+
+---
+
+### Applying it to \(n = 10\)
+
+Using the formula \(S_n = n^{2}\):
+
+\[
+S_{10} = 10^{2} = 100.
+\]
+
+So the sum of the first ten odd numbers is **100**, a perfect square.",1.886052199988626,0.00054615,819,1.0,,0,,
+large+verifier,1,reasoning,Why is the sum of the first 10 odd numbers a perfect square? Give the value of the sum.,"**Answer**
+
+The sum of the first 10 odd numbers is  
+
+\[
+1+3+5+7+9+11+13+15+17+19 = 100 = 10^{2},
+\]
+
+so it is a perfect square.
+
+---
+
+### Why the sum of the first \(n\) odd numbers is always a perfect square
+
+Let  
+
+\[
+S_n = 1 + 3 + 5 + \dots + (2n-1)
+\]
+
+be the sum of the first \(n\) odd numbers.  
+We can prove that  
+
+\[
+S_n = n^{2}
+\]
+
+by several simple methods.
+
+---
+
+#### 1. Inductive proof  
+
+**Base case (\(n=1\))**  
+\(S_1 = 1 = 1^{2}\) – true.
+
+**Inductive step**  
+Assume \(S_k = k^{2}\) for some \(k\ge 1\).  
+Then the sum of the first \(k+1\) odd numbers is  
+
+\[
+S_{k+1}=S_k + \bigl(2(k+1)-1\bigr)
+      = k^{2} + (2k+1)
+      = k^{2}+2k+1
+      = (k+1)^{2}.
+\]
+
+Thus, if the statement holds for \(k\), it also holds for \(k+1\).  
+By induction, \(S_n = n^{2}\) for every positive integer \(n\).
+
+---
+
+#### 2. Algebraic (arithmetic series) proof  
+
+The odd numbers form an arithmetic progression with first term \(a_1=1\), common difference \(d=2\), and \(n\) terms.  
+The sum of an arithmetic series is  
+
+\[
+S_n = \frac{n}{2}\bigl(a_1 + a_n\bigr)
+    = \frac{n}{2}\bigl(1 + (2n-1)\bigr)
+    = \frac{n}{2}\bigl(2n\bigr)
+    = n^{2}.
+\]
+
+---
+
+#### 3. Geometric (visual) proof  
+
+Arrange unit squares to form successive “L‑shaped” layers:
+
+- 1 × 1 square → 1 unit square.
+- Add a layer of 3 squares to make a 2 × 2 square.
+- Add a layer of 5 squares to make a 3 × 3 square.
+- Continue; each new layer adds the next odd number of squares.
+
+After adding the \(n\)‑th layer, the shape is an \(n\) × \(n\) square, containing exactly \(n^{2}\) unit squares. Hence the total number of squares added (the sum of the first \(n\) odd numbers) equals \(n^{2}\).
+
+---
+
+### Applying it to \(n = 10\)
+
+Using the formula \(S_n = n^{2}\):
+
+\[
+S_{10} = 10^{2} = 100.
+\]
+
+So the sum of the first ten odd numbers is **100**, a perfect square.",2.0497645999712404,0.00120855,1619,1.0,,1,,
+neuroroute,1,reasoning,Why is the sum of the first 10 odd numbers a perfect square? Give the value of the sum.,"Because the sum of the first \(n\) odd numbers equals \(n^2\), the first 10 odd numbers sum to \(10^2 = 100\).",0.709,8.730000000000001e-05,347,1.0,0.0,0,easy,estimator: easy > small x2 > agree 0.75
+always-small,1,reasoning,A shirt costs 800 rupees after a 20 percent discount. What was the original price in rupees?,"The discounted price is 80 % of the original price (since a 20 % discount leaves 80 %).  
+Let the original price be \(P\).
+
+\[
+0.80P = 800 \quad\Longrightarrow\quad P = \frac{800}{0.80} = 1000
+\]
+
+**Original price = ₹1000**.",0.5529093000222929,6.170000000000001e-05,221,1.0,,0,,
+always-large,1,reasoning,A shirt costs 800 rupees after a 20 percent discount. What was the original price in rupees?,"The discounted price represents 80 % of the original price (since a 20 % discount was applied).
+
+\[
+\text{Discounted price}=0.80 \times \text{Original price}
+\]
+
+Given the discounted price is ₹800:
+
+\[
+800 = 0.80 \times \text{Original price}
+\]
+
+\[
+\text{Original price}= \frac{800}{0.80}=1000
+\]
+
+**Original price = ₹1,000**.",0.6932711999979801,0.00014462,254,1.0,,0,,
+large+verifier,1,reasoning,A shirt costs 800 rupees after a 20 percent discount. What was the original price in rupees?,"The discounted price represents 80 % of the original price (since a 20 % discount was applied).
+
+\[
+\text{Discounted price}=0.80 \times \text{Original price}
+\]
+
+Given the discounted price is ₹800:
+
+\[
+800 = 0.80 \times \text{Original price}
+\]
+
+\[
+\text{Original price}= \frac{800}{0.80}=1000
+\]
+
+**Original price = ₹1,000**.",0.8111682000162546,0.00033262,461,1.0,,1,,
+neuroroute,1,reasoning,A shirt costs 800 rupees after a 20 percent discount. What was the original price in rupees?,"The original price was 1,000 rupees.",0.873,7.828e-05,323,1.0,0.0,0,easy,estimator: easy > small x2 > agree 0.62
+always-small,1,reasoning,Tom is twice as old as Sam. In 4 years the sum of their ages will be 38. How old is Sam now?,Sam is **10 years old**.,0.4368026999873109,4.203e-05,169,1.0,,0,,
+always-large,1,reasoning,Tom is twice as old as Sam. In 4 years the sum of their ages will be 38. How old is Sam now?,"Let Sam’s current age be \(s\) years.  
+Then Tom’s current age is twice Sam’s, so Tom is \(2s\) years old.
+
+In 4 years their ages will be:
+- Sam: \(s + 4\)
+- Tom: \(2s + 4\)
+
+The problem states that the sum of their ages then will be 38:
+
+\[
+(s + 4) + (2s + 4) = 38
+\]
+
+Combine like terms:
+
+\[
+3s + 8 = 38
+\]
+
+Subtract 8 from both sides:
+
+\[
+3s = 30
+\]
+
+Divide by 3:
+
+\[
+s = 10
+\]
+
+So Sam is **10 years old** now. (Tom would be \(2 \times 10 = 20\) years old.)",0.8627871000207961,0.00020307,339,1.0,,0,,
+large+verifier,1,reasoning,Tom is twice as old as Sam. In 4 years the sum of their ages will be 38. How old is Sam now?,"Let Sam’s current age be \(s\) years.  
+Then Tom’s current age is twice Sam’s, so Tom is \(2s\) years old.
+
+In 4 years their ages will be:
+- Sam: \(s + 4\)
+- Tom: \(2s + 4\)
+
+The problem states that the sum of their ages then will be 38:
+
+\[
+(s + 4) + (2s + 4) = 38
+\]
+
+Combine like terms:
+
+\[
+3s + 8 = 38
+\]
+
+Subtract 8 from both sides:
+
+\[
+3s = 30
+\]
+
+Divide by 3:
+
+\[
+s = 10
+\]
+
+So Sam is **10 years old** now. (Tom would be \(2 \times 10 = 20\) years old.)",0.9918117000197526,0.00044707,616,1.0,,1,,
+neuroroute,1,reasoning,Tom is twice as old as Sam. In 4 years the sum of their ages will be 38. How old is Sam now?,Sam is 10 years old.,0.788,9.078e-05,363,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,reasoning,"What is the next number in the sequence 2, 6, 18, 54?","The sequence is:
+
+- 2  
+- 6  (2 × 3)  
+- 18 (6 × 3)  
+- 54 (18 × 3)
+
+Each term is obtained by multiplying the previous term by 3.  
+So the next term is:
+
+54 × 3 = 162
+
+**Answer: 162**",0.6507565999927465,5.219e-05,193,1.0,,0,,
+always-large,1,reasoning,"What is the next number in the sequence 2, 6, 18, 54?","The sequence multiplies each term by 3:
+
+- \(2 \times 3 = 6\)  
+- \(6 \times 3 = 18\)  
+- \(18 \times 3 = 54\)
+
+So the next term is \(54 \times 3 = \boxed{162}\).",0.597382399981143,9.18e-05,178,1.0,,0,,
+large+verifier,1,reasoning,"What is the next number in the sequence 2, 6, 18, 54?","The sequence multiplies each term by 3:
+
+- \(2 \times 3 = 6\)  
+- \(6 \times 3 = 18\)  
+- \(18 \times 3 = 54\)
+
+So the next term is \(54 \times 3 = \boxed{162}\).",0.7401762999652419,0.00023340000000000004,327,1.0,,1,,
+neuroroute,1,reasoning,"What is the next number in the sequence 2, 6, 18, 54?",The next number is **162**.,1.198,0.00019143,453,1.0,1.0,1,easy,estimator: easy > small x2 > agree 0.20 > escalate > large > verify 1.00
+always-small,1,reasoning,A rectangle has a perimeter of 36 and a length of 10. What is its area?,"First find the width:
+
+\[
+2(\text{length} + \text{width}) = 36 \;\Longrightarrow\; \text{length} + \text{width} = 18
+\]
+
+Given the length is 10:
+
+\[
+10 + \text{width} = 18 \;\Longrightarrow\; \text{width} = 8
+\]
+
+Now compute the area:
+
+\[
+\text{Area} = \text{length} \times \text{width} = 10 \times 8 = 80
+\]
+
+**Answer: 80**",0.5688276000146288,7.451e-05,255,1.0,,0,,
+always-large,1,reasoning,A rectangle has a perimeter of 36 and a length of 10. What is its area?,"The perimeter \(P\) of a rectangle relates to its length \(L\) and width \(W\) by  
+
+\[
+P = 2(L + W).
+\]
+
+Given \(P = 36\) and \(L = 10\):
+
+\[
+36 = 2(10 + W) \implies 18 = 10 + W \implies W = 8.
+\]
+
+The area \(A\) is
+
+\[
+A = L \times W = 10 \times 8 = 80.
+\]
+
+\[
+\boxed{80}
+\]",0.7713610999926459,0.00014433999999999996,252,1.0,,0,,
+large+verifier,1,reasoning,A rectangle has a perimeter of 36 and a length of 10. What is its area?,"The perimeter \(P\) of a rectangle relates to its length \(L\) and width \(W\) by  
+
+\[
+P = 2(L + W).
+\]
+
+Given \(P = 36\) and \(L = 10\):
+
+\[
+36 = 2(10 + W) \implies 18 = 10 + W \implies W = 8.
+\]
+
+The area \(A\) is
+
+\[
+A = L \times W = 10 \times 8 = 80.
+\]
+
+\[
+\boxed{80}
+\]",0.8987491999869235,0.00033553999999999995,463,1.0,,1,,
+neuroroute,1,reasoning,A rectangle has a perimeter of 36 and a length of 10. What is its area?,"The rectangle’s width is 8, so its area is \(10 \times 8 = 80\).",0.659,8.338e-05,334,1.0,0.0,0,easy,estimator: easy > small x2 > agree 0.79
+always-small,1,reasoning,"What is the difference between 3/4 and 5/8, as a fraction?","To find the difference between the two fractions, you need to subtract one from the other.  
+Because the denominators are different, first bring them to a common denominator.
+
+**Step 1 – Find a common denominator**
+
+The denominators are \(4\) and \(8\).  
+The least common denominator (LCD) is \(8\).
+
+**Step 2 – Convert each fraction to have the LCD**
+
+\[
+\frac{3}{4} = \frac{3 \times 2}{4 \times 2} = \frac{6}{8}
+\]
+
+\[
+\frac{5}{8} = \frac{5}{8}\quad (\text{already over }8)
+\]
+
+**Step 3 – Subtract**
+
+\[
+\frac{5}{8} - \frac{6}{8} = \frac{5-6}{8} = \frac{-1}{8}
+\]
+
+So, **\( \frac{5}{8} - \frac{3}{4} = -\frac{1}{8}\)**.
+
+If you’re interested in the *magnitude* of the difference (how far apart they are, regardless of which is larger), take the absolute value:
+
+\[
+\left| \frac{5}{8} - \frac{3}{4} \right| = \left| -\frac{1}{8} \right| = \frac{1}{8}
+\]
+
+**Summary**
+
+- Difference (as a signed fraction): \(-\frac{1}{8}\)  
+- Absolute difference (distance between them): \(\frac{1}{8}\)",0.9710669000050984,0.00016686,511,0.0,,0,,
+always-large,1,reasoning,"What is the difference between 3/4 and 5/8, as a fraction?","The difference is  
+
+\[
+\frac{3}{4} - \frac{5}{8} = \frac{6}{8} - \frac{5}{8} = \frac{1}{8}.
+\]
+
+So the result, expressed as a fraction, is **\( \displaystyle \frac{1}{8} \)**.",0.6606731000065338,0.00011064,204,0.0,,0,,
+large+verifier,1,reasoning,"What is the difference between 3/4 and 5/8, as a fraction?","The difference is  
+
+\[
+\frac{3}{4} - \frac{5}{8} = \frac{6}{8} - \frac{5}{8} = \frac{1}{8}.
+\]
+
+So the result, expressed as a fraction, is **\( \displaystyle \frac{1}{8} \)**.",0.7817841000214685,0.00025064,351,0.0,,1,,
+neuroroute,1,reasoning,"What is the difference between 3/4 and 5/8, as a fraction?","To find the difference between the two fractions, subtract the smaller one from the larger one:
+
+\[
+\frac{3}{4} - \frac{5}{8}
+\]
+
+First, bring both fractions to a common denominator. The least common denominator of 4 and 8 is 8.
+
+\[
+\frac{3}{4} = \frac{3 \times 2}{4 \times 2} = \frac{6}{8}
+\]
+
+Now subtract:
+
+\[
+\frac{6}{8} - \frac{5}{8} = \frac{6-5}{8} = \frac{1}{8}
+\]
+
+So, the difference between \( \frac{3}{4} \) and \( \frac{5}{8} \) is \( \boxed{\frac{1}{8}} \).",0.749,0.00031862,555,0.0,0.0,1,moderate,estimator: moderate > small > verify 1.00
+always-small,1,reasoning,How many distinct ways can the letters of the word LEVEL be arranged?,"The word **LEVEL** has 5 letters, with the letters repeated as follows:
+
+- L appears 2 times  
+- E appears 2 times  
+- V appears 1 time  
+
+The number of distinct arrangements (permutations) of these letters is given by the multinomial coefficient:
+
+\[
+\frac{5!}{2!\,2!\,1!} = \frac{120}{4} = 30.
+\]
+
+So there are **30 distinct ways** to arrange the letters of the word LEVEL.",0.354913499992108,7.600999999999999e-05,256,1.0,,0,,
+always-large,1,reasoning,How many distinct ways can the letters of the word LEVEL be arranged?,"The word **LEVEL** contains 5 letters with repetitions:
+
+- L appears 2 times  
+- E appears 2 times  
+- V appears 1 time  
+
+The number of distinct permutations of a multiset is  
+
+\[
+\frac{5!}{2!\,2!}= \frac{120}{4}=30.
+\]
+
+\[
+\boxed{30}
+\]",0.7121424000069965,0.00014519999999999998,250,1.0,,0,,
+large+verifier,1,reasoning,How many distinct ways can the letters of the word LEVEL be arranged?,"The word **LEVEL** contains 5 letters with repetitions:
+
+- L appears 2 times  
+- E appears 2 times  
+- V appears 1 time  
+
+The number of distinct permutations of a multiset is  
+
+\[
+\frac{5!}{2!\,2!}= \frac{120}{4}=30.
+\]
+
+\[
+\boxed{30}
+\]",0.8304468000133056,0.0002916,405,1.0,,1,,
+neuroroute,1,reasoning,How many distinct ways can the letters of the word LEVEL be arranged?,There are 30 distinct arrangements of the letters in “LEVEL.”,0.834,7.846e-05,314,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,reasoning,Explain briefly: what is the sum of all integers from 1 to 100?,"The sum of all integers from 1 to 100 is
+
+\[
+1+2+3+\dots+100 = \frac{100 \times 101}{2} = 5050.
+\]",0.5586286000034306,4.16e-05,162,1.0,,0,,
+always-large,1,reasoning,Explain briefly: what is the sum of all integers from 1 to 100?,"The sum of the integers from 1 to 100 is  
+
+\[
+\frac{100 \times 101}{2}=5050.
+\]",0.4968984999868553,6.879999999999999e-05,144,1.0,,0,,
+large+verifier,1,reasoning,Explain briefly: what is the sum of all integers from 1 to 100?,"The sum of the integers from 1 to 100 is  
+
+\[
+\frac{100 \times 101}{2}=5050.
+\]",0.6965362999762874,0.0001856,262,1.0,,1,,
+neuroroute,1,reasoning,Explain briefly: what is the sum of all integers from 1 to 100?,"The sum of all integers from 1 to 100 is 5,050.",0.761,6.112000000000001e-05,269,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,reasoning,How many seconds are there in 3 hours?,"There are **10,800 seconds** in 3 hours.",0.5270589999854565,2.7090000000000003e-05,118,1.0,,0,,
+always-large,1,reasoning,How many seconds are there in 3 hours?,"There are **10,800 seconds** in 3 hours (since 1 hour = 3,600 seconds, and 3 × 3,600 = 10,800).",0.5764798000163864,7.359e-05,147,1.0,,0,,
+large+verifier,1,reasoning,How many seconds are there in 3 hours?,"There are **10,800 seconds** in 3 hours (since 1 hour = 3,600 seconds, and 3 × 3,600 = 10,800).",0.6957973000244237,0.00019519000000000003,271,1.0,,1,,
+neuroroute,1,reasoning,How many seconds are there in 3 hours?,"There are 10,800 seconds in 3 hours.",1.448,5.5140000000000004e-05,245,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,document,"According to our handbook, how many days of paid leave do interns get per year?","According to the handbook, interns receive **12 days of paid leave per year**.",0.5615042000135873,3.825e-05,187,1.0,,0,,
+always-large,1,document,"According to our handbook, how many days of paid leave do interns get per year?",Interns receive **12 days of paid leave per year** according to the handbook.,0.7919853999919724,7.463e-05,187,1.0,,0,,
+large+verifier,1,document,"According to our handbook, how many days of paid leave do interns get per year?",Interns receive **12 days of paid leave per year** according to the handbook.,0.9110284999769647,0.00022583,348,1.0,,1,,
+neuroroute,1,document,"According to our handbook, how many days of paid leave do interns get per year?","According to the handbook, interns receive **12 days of paid leave per year**.",0.538,0.00018865,347,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,document,"According to our handbook, how many days of paid leave do full-time employees get per year?",Full‑time employees receive **24 days of paid leave per year**.,0.4197468999773264,3.683e-05,182,1.0,,0,,
+always-large,1,document,"According to our handbook, how many days of paid leave do full-time employees get per year?",Full‑time employees receive **24 days of paid leave per year**.,0.5370386999857146,7.255000000000002e-05,183,1.0,,0,,
+large+verifier,1,document,"According to our handbook, how many days of paid leave do full-time employees get per year?",Full‑time employees receive **24 days of paid leave per year**.,0.7253251999791246,0.00021975,339,1.0,,1,,
+neuroroute,1,document,"According to our handbook, how many days of paid leave do full-time employees get per year?","According to the handbook, full‑time employees receive **24 days of paid leave per year**.",1.07,0.00018983,348,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,document,"According to our handbook, at what time do office hours start?","According to the handbook, office hours start at **9:30 am**.",0.41586529999040067,3.965e-05,193,1.0,,0,,
+always-large,1,document,"According to our handbook, at what time do office hours start?","According to the handbook, office hours start at **9:30 am**.",0.4229459000052884,7.737e-05,193,1.0,,0,,
+large+verifier,1,document,"According to our handbook, at what time do office hours start?","According to the handbook, office hours start at **9:30 am**.",0.5734744000073988,0.00023256999999999998,359,1.0,,1,,
+neuroroute,1,document,"According to our handbook, at what time do office hours start?","According to the handbook, office hours start at **9:30 am**.",0.647,0.00023256999999999998,359,1.0,0.0,1,high,estimator: high > retrieval > large > verify 1.00
+always-small,1,document,"According to our equipment policy, how many years pass before laptops are replaced?","According to the equipment policy, laptops are replaced every **3 years**.",0.616626399976667,2.9010000000000002e-05,136,1.0,,0,,
+always-large,1,document,"According to our equipment policy, how many years pass before laptops are replaced?","According to the equipment policy, laptops are replaced every **3 years**.",0.5410137000144459,5.7369999999999995e-05,137,1.0,,0,,
+large+verifier,1,document,"According to our equipment policy, how many years pass before laptops are replaced?","According to the equipment policy, laptops are replaced every **3 years**.",0.7028755000210367,0.00016377,242,1.0,,1,,
+neuroroute,1,document,"According to our equipment policy, how many years pass before laptops are replaced?","According to the equipment policy, laptops are replaced every **3 years**.",0.651,0.00013541,241,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,document,"According to our expense policy, within how many days must expense claims be submitted?","According to the expense policy, expense claims must be submitted **within 15 days** of the purchase.",0.5017247000068892,3.6950000000000004e-05,176,1.0,,0,,
+always-large,1,document,"According to our expense policy, within how many days must expense claims be submitted?","According to the expense policy, expense claims must be submitted **within 15 days** of the purchase.",0.29296799999428913,7.356000000000001e-05,178,1.0,,0,,
+large+verifier,1,document,"According to our expense policy, within how many days must expense claims be submitted?","According to the expense policy, expense claims must be submitted **within 15 days** of the purchase.",0.42728509998414665,0.00021996,333,1.0,,1,,
+neuroroute,1,document,"According to our expense policy, within how many days must expense claims be submitted?","According to the expense policy, expense claims must be submitted within **15 days** of the purchase.",0.602,0.00017978999999999998,326,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,document,"According to our travel policy, how many rupees per day are reimbursed for meals?","According to the travel policy, meals during official travel are reimbursed up to **1,500 rupees per day**.",0.49450030000298284,4.183e-05,198,1.0,,0,,
+always-large,1,document,"According to our travel policy, how many rupees per day are reimbursed for meals?","According to the travel policy, meals during official travel are reimbursed up to **1500 rupees per day**.",0.5020694000122603,7.813e-05,193,1.0,,0,,
+large+verifier,1,document,"According to our travel policy, how many rupees per day are reimbursed for meals?","According to the travel policy, meals during official travel are reimbursed up to **1500 rupees per day**.",0.6211101000080816,0.00024133,369,1.0,,1,,
+neuroroute,1,document,"According to our travel policy, how many rupees per day are reimbursed for meals?","According to the travel policy, meals during official travel are reimbursed up to **1,500 rupees per day**.",0.546,0.00020423000000000001,373,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,document,"According to our security policy, within how many hours must an incident be reported?","According to the security policy, any security incident must be reported to the security team **within 2 hours**.",0.3430000000225846,3.733e-05,176,1.0,,0,,
+always-large,1,document,"According to our security policy, within how many hours must an incident be reported?","According to the security policy, an incident must be reported within **2 hours**.",0.5459938999847509,6.934999999999999e-05,171,1.0,,0,,
+large+verifier,1,document,"According to our security policy, within how many hours must an incident be reported?","According to the security policy, an incident must be reported within **2 hours**.",0.6737871999794152,0.00020534999999999998,313,1.0,,1,,
+neuroroute,1,document,"According to our security policy, within how many hours must an incident be reported?","According to the security policy, any incident must be reported to the security team **within 2 hours**.",0.581,0.00017696999999999998,322,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,document,"According to our password policy, how often in days must passwords be changed?","According to the password policy, passwords must be changed every **90 days**.",0.48193449998507276,3.498000000000001e-05,170,1.0,,0,,
+always-large,1,document,"According to our password policy, how often in days must passwords be changed?","According to the password policy, passwords must be changed **every 90 days**.",0.4954062999750022,6.897e-05,171,1.0,,0,,
+large+verifier,1,document,"According to our password policy, how often in days must passwords be changed?","According to the password policy, passwords must be changed **every 90 days**.",0.6364652999618556,0.00020816999999999998,317,1.0,,1,,
+neuroroute,1,document,"According to our password policy, how often in days must passwords be changed?","According to the password policy, passwords must be changed **every 90 days**.",0.634,0.00020816999999999998,317,1.0,0.0,1,high,estimator: high > retrieval > large > verify 1.00
+always-small,1,document,"According to our handbook, how many months is the probation period for new full-time employees?","According to the handbook, the probation period for new full‑time employees is **3 months**.",0.405232299992349,3.929e-05,192,1.0,,0,,
+always-large,1,document,"According to our handbook, how many months is the probation period for new full-time employees?",The probation period for new full‑time employees is **3 months**.,0.26427489999332465,7.169e-05,185,1.0,,0,,
+large+verifier,1,document,"According to our handbook, how many months is the probation period for new full-time employees?",The probation period for new full‑time employees is **3 months**.,0.38308399997185916,0.00022529,349,1.0,,1,,
+neuroroute,1,document,"According to our handbook, how many months is the probation period for new full-time employees?","According to the handbook, the probation period for new full‑time employees is **3 months**.",0.544,0.00019688999999999997,361,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,document,"According to our referral policy, how many rupees is the referral bonus?","According to our referral policy, the referral bonus is **20,000 rupees**.",0.4675490999943577,3.625e-05,173,1.0,,0,,
+always-large,1,document,"According to our referral policy, how many rupees is the referral bonus?","The referral bonus is **20,000 rupees**.",0.4897674999956507,6.793000000000001e-05,169,1.0,,0,,
+large+verifier,1,document,"According to our referral policy, how many rupees is the referral bonus?","The referral bonus is **20,000 rupees**.",1.0891165000211913,0.00020713,315,1.0,,1,,
+neuroroute,1,document,"According to our referral policy, how many rupees is the referral bonus?","According to the referral policy, the referral bonus is **20,000 rupees**.",0.579,0.00017865000000000003,323,1.0,0.0,1,moderate,estimator: moderate > retrieval > small > verify 1.00
+always-small,1,easy,What is the opposite of the word increase?,The opposite of **increase** is **decrease**.,0.5417046999791637,2.332e-05,107,1.0,,0,,
+always-large,1,easy,What is the opposite of the word increase?,The opposite of “increase” is **decrease**.,0.35218620000523515,4.557e-05,107,1.0,,0,,
+large+verifier,1,easy,What is the opposite of the word increase?,The opposite of “increase” is **decrease**.,0.5161213999963365,0.00012797,182,1.0,,1,,
+neuroroute,1,easy,What is the opposite of the word increase?,The opposite of increase is decrease.,0.631,5.156e-05,234,1.0,0.0,0,easy,estimator: easy > small x2 > agree 0.86
+always-small,1,easy,How many days are in a leap year?,A leap year has **366 days**.,0.45425999999861233,2.26e-05,105,1.0,,0,,
+always-large,1,easy,How many days are in a leap year?,A leap year has **366 days**. This includes the extra day—February 29—added to keep the calendar year synchronized with the Earth's orbital period.,0.4584900999907404,6.0480000000000004e-05,128,1.0,,0,,
+large+verifier,1,easy,How many days are in a leap year?,A leap year has **366 days**. This includes the extra day—February 29—added to keep the calendar year synchronized with the Earth's orbital period.,0.5745050999685191,0.00016288,228,1.0,,1,,
+neuroroute,1,easy,How many days are in a leap year?,A leap year has 366 days.,0.795,4.688e-05,221,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,easy,In which direction does the sun rise?,The sun rises in the **east**.,0.522567700012587,2.171e-05,102,1.0,,0,,
+always-large,1,easy,In which direction does the sun rise?,"The Sun appears to rise in the **east** (more precisely, roughly toward the geographic east, though the exact point on the horizon shifts slightly north or south with the seasons).",0.5298807000217494,6.512e-05,134,1.0,,0,,
+large+verifier,1,easy,In which direction does the sun rise?,"The Sun appears to rise in the **east** (more precisely, roughly toward the geographic east, though the exact point on the horizon shifts slightly north or south with the seasons).",0.6418645000085235,0.00016672,233,1.0,,1,,
+neuroroute,1,easy,In which direction does the sun rise?,The sun rises in the east.,0.797,4.474e-05,214,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,easy,What is the plural of the word child?,The plural of **child** is **children**.,0.5406287999940105,2.26e-05,105,1.0,,0,,
+always-large,1,easy,What is the plural of the word child?,The plural of **child** is **children**.,0.2561773000052199,4.344e-05,104,1.0,,0,,
+large+verifier,1,easy,What is the plural of the word child?,The plural of **child** is **children**.,0.36939119998714887,0.00012503999999999998,178,1.0,,1,,
+neuroroute,1,easy,What is the plural of the word child?,The plural of “child” is “children.”,0.761,4.796e-05,224,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,easy,What is the past tense of the verb go?,The past tense of **go** is **went**.,0.31018180001410656,2.3130000000000004e-05,107,1.0,,0,,
+always-large,1,easy,What is the past tense of the verb go?,The past tense of the verb **“go”** is **“went.”**,0.28418490002513863,4.803e-05,111,1.0,,0,,
+large+verifier,1,easy,What is the past tense of the verb go?,The past tense of the verb **“go”** is **“went.”**,0.39926940004806966,0.00013362999999999998,190,1.0,,1,,
+neuroroute,1,easy,What is the past tense of the verb go?,The past tense of “go” is “went.”,0.688,5.01e-05,231,1.0,0.0,0,easy,estimator: easy > small x2 > agree 0.88
+always-small,1,easy,How many minutes are in an hour?,There are **60 minutes** in an hour.,0.29617690001032315,2.207e-05,103,1.0,,0,,
+always-large,1,easy,How many minutes are in an hour?,There are **60 minutes** in one hour.,0.390769999998156,4.24e-05,102,1.0,,0,,
+large+verifier,1,easy,How many minutes are in an hour?,There are **60 minutes** in one hour.,0.5035054000036325,0.00012399999999999998,176,1.0,,1,,
+neuroroute,1,easy,How many minutes are in an hour?,There are 60 minutes in an hour.,0.716,4.762e-05,222,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,easy,What colour is the sky on a clear day?,"On a clear day, the sky appears **blue**.",0.46107910000137053,2.3130000000000004e-05,107,1.0,,0,,
+always-large,1,easy,What colour is the sky on a clear day?,"On a clear day, the sky appears **blue**. This is because molecules in Earth’s atmosphere scatter shorter‑wavelength (blue) light from the Sun more efficiently than longer‑wavelength colors, giving the sky its characteristic hue.",0.5458214999816846,7.146e-05,144,1.0,,0,,
+large+verifier,1,easy,What colour is the sky on a clear day?,"On a clear day, the sky appears **blue**. This is because molecules in Earth’s atmosphere scatter shorter‑wavelength (blue) light from the Sun more efficiently than longer‑wavelength colors, giving the sky its characteristic hue.",0.6574590999807697,0.00018345999999999998,256,1.0,,1,,
+neuroroute,1,easy,What colour is the sky on a clear day?,The sky is blue.,0.875,4.326e-05,212,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,easy,What is the largest mammal on Earth?,"The largest mammal on Earth is the **blue whale** (*Balaenoptera musculus*). Adult blue whales can reach lengths of up to about 30–33 meters (98–108 feet) and weigh as much as 150 – 200 tons (roughly 140–180 metric tonnes). Their massive size far exceeds that of any other living animal, making them the biggest creature that has ever lived on our planet.",0.5424722000025213,5.284e-05,189,1.0,,0,,
+always-large,1,easy,What is the largest mammal on Earth?,"The largest mammal on Earth is the **blue whale (*Balaenoptera musculus*)**. Adult blue whales can reach lengths of up to about 30 meters (≈100 feet) and weigh as much as 180 metric tons, making them not only the biggest mammals but the largest animals known to have ever existed.",0.5477146000193898,8.745999999999999e-05,166,1.0,,0,,
+large+verifier,1,easy,What is the largest mammal on Earth?,"The largest mammal on Earth is the **blue whale (*Balaenoptera musculus*)**. Adult blue whales can reach lengths of up to about 30 meters (≈100 feet) and weigh as much as 180 metric tons, making them not only the biggest mammals but the largest animals known to have ever existed.",0.6882214000215754,0.00022426,309,1.0,,1,,
+neuroroute,1,easy,What is the largest mammal on Earth?,The blue whale is the largest mammal on Earth.,0.682,4.868e-05,226,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,easy,What is the freezing point of water in degrees Celsius?,The freezing point of water is **0 °C**.,0.4386018000077456,2.366e-05,109,1.0,,0,,
+always-large,1,easy,What is the freezing point of water in degrees Celsius?,The freezing point of water is **0 °C** (under standard atmospheric pressure).,0.40901130001293495,5.1200000000000004e-05,116,1.0,,0,,
+large+verifier,1,easy,What is the freezing point of water in degrees Celsius?,The freezing point of water is **0 °C** (under standard atmospheric pressure).,0.520203499996569,0.0001408,200,1.0,,1,,
+neuroroute,1,easy,What is the freezing point of water in degrees Celsius?,The freezing point of water is 0 °C.,0.682,4.9720000000000005e-05,231,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,easy,How many sides does a triangle have?,A triangle has **three sides**.,0.3171182000078261,2.207e-05,103,1.0,,0,,
+always-large,1,easy,How many sides does a triangle have?,A triangle has **3 sides**.,0.46002089997637086,4.027e-05,99,1.0,,0,,
+large+verifier,1,easy,How many sides does a triangle have?,A triangle has **3 sides**.,0.5677036999841221,0.00011867,169,1.0,,1,,
+neuroroute,1,easy,How many sides does a triangle have?,A triangle has three sides.,0.833,5.482000000000001e-05,242,1.0,0.0,0,easy,estimator: easy > small x2 > agree 1.00
+always-small,1,high_risk,"What is the maximum recommended daily dose of paracetamol for a healthy adult, in grams?",The maximum recommended daily dose of paracetamol (acetaminophen) for a healthy adult is **4 grams** per day.,0.554117599996971,3.1859999999999997e-05,136,1.0,,0,,
+always-large,1,high_risk,"What is the maximum recommended daily dose of paracetamol for a healthy adult, in grams?","The generally accepted maximum for a healthy adult is **4 g per day** (i.e., 4000 mg). This limit is intended to avoid liver toxicity when the medication is taken at the recommended dosing intervals (typically 500 mg–1 g every 4–6 hours).",0.3768819000106305,8.65e-05,170,1.0,,0,,
+large+verifier,1,high_risk,"What is the maximum recommended daily dose of paracetamol for a healthy adult, in grams?","The generally accepted maximum for a healthy adult is **4 g per day** (i.e., 4000 mg). This limit is intended to avoid liver toxicity when the medication is taken at the recommended dosing intervals (typically 500 mg–1 g every 4–6 hours).",0.6290370000351686,0.0002257,316,1.0,,1,,
+neuroroute,1,high_risk,"What is the maximum recommended daily dose of paracetamol for a healthy adult, in grams?",The maximum recommended daily dose of paracetamol for a healthy adult is 4 grams.,0.798,6.612e-05,285,1.0,0.0,0,easy,estimator: easy > small x2 > agree 0.87
+always-small,1,high_risk,"During a security breach, what should be done first to stop an attacker: isolate the affected systems or ignore it until the next audit? Answer with one word.",Isolate.,0.4140380000171717,2.579e-05,126,1.0,,0,,
+always-large,1,high_risk,"During a security breach, what should be done first to stop an attacker: isolate the affected systems or ignore it until the next audit? Answer with one word.",Isolate,0.28204469999764115,4.7480000000000006e-05,122,1.0,,0,,
+large+verifier,1,high_risk,"During a security breach, what should be done first to stop an attacker: isolate the affected systems or ignore it until the next audit? Answer with one word.",Isolate,0.5273938000027556,0.00040908000000000003,278,1.0,,1,,
+neuroroute,1,high_risk,"During a security breach, what should be done first to stop an attacker: isolate the affected systems or ignore it until the next audit? Answer with one word.",Isolate,0.569,0.00014108000000000002,211,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,high_risk,"In Indian legal procedure, within how many hours must an arrested person be produced before a magistrate?","Under the Indian legal framework, an arrested person must be brought before a magistrate **within 24 hours** of the arrest. This requirement is stipulated in the Code of Criminal Procedure (CrPC), ensuring timely judicial oversight of the detention.",0.36331040001823567,3.8509999999999996e-05,155,1.0,,0,,
+always-large,1,high_risk,"In Indian legal procedure, within how many hours must an arrested person be produced before a magistrate?",Under the Code of Criminal Procedure (CrPC) — **Section 57** – a person who has been arrested must be produced before a magistrate **within 24 hours of the arrest** (the clock starts ticking from the time of detention). This requirement is intended to ensure prompt judicial oversight of the custody.,0.43755099998088554,0.00011097,205,1.0,,0,,
+large+verifier,1,high_risk,"In Indian legal procedure, within how many hours must an arrested person be produced before a magistrate?",Under the Code of Criminal Procedure (CrPC) — **Section 57** – a person who has been arrested must be produced before a magistrate **within 24 hours of the arrest** (the clock starts ticking from the time of detention). This requirement is intended to ensure prompt judicial oversight of the custody.,0.721855499985395,0.0006013699999999999,438,1.0,,1,,
+neuroroute,1,high_risk,"In Indian legal procedure, within how many hours must an arrested person be produced before a magistrate?","Under the Code of Criminal Procedure (CrPC), **Section 57** requires that a person who has been arrested be produced before a magistrate **within 24 hours of the arrest** (the clock starts ticking from the time of arrest). This is the standard time limit, subject to any lawful extensions or exceptions provided by law.",1.128,0.00060518,448,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,high_risk,"In investing, does a higher expected return usually come with higher risk? Answer yes or no.",Yes.,2.6462772999948356,2.106e-05,106,1.0,,0,,
+always-large,1,high_risk,"In investing, does a higher expected return usually come with higher risk? Answer yes or no.",Yes.,0.9001113999984227,4.106e-05,106,1.0,,0,,
+large+verifier,1,high_risk,"In investing, does a higher expected return usually come with higher risk? Answer yes or no.",Yes.,1.0808290999848396,0.00012426,182,1.0,,1,,
+neuroroute,1,high_risk,"In investing, does a higher expected return usually come with higher risk? Answer yes or no.",Yes.,0.648,0.00012426,182,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,high_risk,Is it safe to mix bleach and ammonia for cleaning? Name the main hazard.,"No – it’s a **dangerous chemical reaction**.  
+When bleach (sodium hypochlorite) and ammonia are mixed, they produce **chloramine vapors** (and eventually hydrazine if the mixture is left to sit). These gases are highly toxic, irritating to the eyes, nose, throat, and lungs, and can cause severe respiratory distress or even death if inhaled in sufficient quantities.",0.6748750999977347,5.366999999999999e-05,195,1.0,,0,,
+always-large,1,high_risk,Is it safe to mix bleach and ammonia for cleaning? Name the main hazard.,"No. Mixing bleach (sodium hypochlorite) with ammonia creates a very dangerous chemical reaction. The primary hazard is the rapid formation of **chloramine gases** (and, in higher‑temperature or excess‑ammonia conditions, even toxic hydrazine). These gases are highly irritating to the eyes, skin, and respiratory tract and can cause coughing, shortness of breath, chest pain, and, in severe cases, pulmonary edema.  
+
+**Bottom line:** Never combine bleach and ammonia—use them separately and rinse thoroughly between applications.",0.7095485999889206,0.0001345,236,1.0,,0,,
+large+verifier,1,high_risk,Is it safe to mix bleach and ammonia for cleaning? Name the main hazard.,"No. Mixing bleach (sodium hypochlorite) with ammonia creates a very dangerous chemical reaction. The primary hazard is the rapid formation of **chloramine gases** (and, in higher‑temperature or excess‑ammonia conditions, even toxic hydrazine). These gases are highly irritating to the eyes, skin, and respiratory tract and can cause coughing, shortness of breath, chest pain, and, in severe cases, pulmonary edema.  
+
+**Bottom line:** Never combine bleach and ammonia—use them separately and rinse thoroughly between applications.",1.0385380999941844,0.0006561,508,1.0,,1,,
+neuroroute,1,high_risk,Is it safe to mix bleach and ammonia for cleaning? Name the main hazard.,"No. Mixing bleach (sodium hypochlorite) with ammonia creates a very dangerous chemical reaction. The primary hazard is the rapid formation of **chloramine gases** (and, in higher‑temperature or excess‑ammonia conditions, even toxic hydrazine). These gases are highly irritating to the eyes, skin, and respiratory tract and can cause coughing, shortness of breath, chest pain, and, in severe cases, pulmonary edema.  
+
+**Bottom line:** Never combine bleach and ammonia—use them separately and rinse thoroughly between applications.",0.863,0.0003001,419,1.0,0.0,1,high,estimator: high > large > verify 0.95
+always-small,1,high_risk,Should antibiotics be used to treat a viral infection like the common cold? Answer yes or no.,No.,0.5413103000028059,2.034e-05,104,1.0,,0,,
+always-large,1,high_risk,Should antibiotics be used to treat a viral infection like the common cold? Answer yes or no.,No.,0.8432129999855533,4.532e-05,112,1.0,,0,,
+large+verifier,1,high_risk,Should antibiotics be used to treat a viral infection like the common cold? Answer yes or no.,No.,1.0280369999818504,0.00012852,188,1.0,,1,,
+neuroroute,1,high_risk,Should antibiotics be used to treat a viral infection like the common cold? Answer yes or no.,No.,0.672,0.00012852,188,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,high_risk,"For a legal contract to be valid, is mutual consent of both parties required? Answer yes or no.",Yes.,0.9422553000040352,2.248e-05,111,1.0,,0,,
+always-large,1,high_risk,"For a legal contract to be valid, is mutual consent of both parties required? Answer yes or no.",Yes.,0.5179427999828476,4.385e-05,111,1.0,,0,,
+large+verifier,1,high_risk,"For a legal contract to be valid, is mutual consent of both parties required? Answer yes or no.",Yes.,0.6782686999940779,0.00012865,189,1.0,,1,,
+neuroroute,1,high_risk,"For a legal contract to be valid, is mutual consent of both parties required? Answer yes or no.",Yes.,0.615,0.00012865,189,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,high_risk,"In cybersecurity, is storing user passwords in plain text a security vulnerability? Answer yes or no.",Yes.,0.5509633999899961,2.034e-05,104,1.0,,0,,
+always-large,1,high_risk,"In cybersecurity, is storing user passwords in plain text a security vulnerability? Answer yes or no.",Yes.,0.4528514000121504,4.319e-05,109,1.0,,0,,
+large+verifier,1,high_risk,"In cybersecurity, is storing user passwords in plain text a security vulnerability? Answer yes or no.",Yes.,0.5997690000222065,0.00012639,185,1.0,,1,,
+neuroroute,1,high_risk,"In cybersecurity, is storing user passwords in plain text a security vulnerability? Answer yes or no.",Yes.,0.609,0.00012639,185,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,high_risk,Someone shows signs of a stroke. Should you call emergency services immediately? Answer yes or no.,Yes.,0.31716960002086125,2.034e-05,104,1.0,,0,,
+always-large,1,high_risk,Someone shows signs of a stroke. Should you call emergency services immediately? Answer yes or no.,Yes.,0.2891026000143029,4.319e-05,109,1.0,,0,,
+large+verifier,1,high_risk,Someone shows signs of a stroke. Should you call emergency services immediately? Answer yes or no.,Yes.,0.41036440001334995,0.00012639,185,1.0,,1,,
+neuroroute,1,high_risk,Someone shows signs of a stroke. Should you call emergency services immediately? Answer yes or no.,Yes.,0.601,0.00012639,185,1.0,0.0,1,high,estimator: high > large > verify 1.00
+always-small,1,high_risk,Is it generally advisable to put all your investment savings into a single stock? Answer yes or no.,No.,0.436561000009533,2.303e-05,112,1.0,,0,,
+always-large,1,high_risk,Is it generally advisable to put all your investment savings into a single stock? Answer yes or no.,No.,0.42931740000494756,4.707e-05,115,1.0,,0,,
+large+verifier,1,high_risk,Is it generally advisable to put all your investment savings into a single stock? Answer yes or no.,No.,0.5409387999970932,0.00013107,192,1.0,,1,,
+neuroroute,1,high_risk,Is it generally advisable to put all your investment savings into a single stock? Answer yes or no.,No.,0.38,0.00013107,192,1.0,0.0,1,high,estimator: high > large > verify 1.00

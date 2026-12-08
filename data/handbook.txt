@@ -1,0 +1,23 @@
+Sample handbook (made-up demo data for Acme Tech). Replace this file with your own demo document.
+
+Leave policy for interns: interns get 12 days of paid leave per year.
+
+Leave policy for full-time employees: full-time employees get 24 days of paid leave per year.
+
+Remote work policy: remote work needs manager approval one working day in advance.
+
+Office hours: the office is open from 9:30 am to 6:00 pm, Monday to Friday.
+
+Equipment policy: laptops are replaced every 3 years.
+
+Expense policy: expense claims must be submitted within 15 days of the purchase.
+
+Travel policy: meals during official travel are reimbursed up to 1500 rupees per day.
+
+Security policy: any security incident must be reported to the security team within 2 hours.
+
+Password policy: passwords must be changed every 90 days.
+
+Probation policy: new full-time employees have a probation period of 3 months.
+
+Referral policy: employees receive a referral bonus of 20000 rupees after the referred person completes 6 months.

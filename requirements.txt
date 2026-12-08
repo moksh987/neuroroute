@@ -1,0 +1,7 @@
+groq
+python-dotenv
+scikit-learn
+streamlit
+pandas
+matplotlib
+numpy
