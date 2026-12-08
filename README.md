@@ -73,6 +73,8 @@ After the first full run, 9 answers were marked wrong because of formatting only
 - Single run of 60 queries, so no spread is reported. The test set is fairly easy, which is why every system reaches 100%.
 - Verifier scores are a model's opinion, not calibrated probabilities, and are nearly always 1.00. Easy-path confidence is an agreement score between two samples, not a probability.
 - Answers are checked by text match. The high_risk rubric is crude (yes/no or keyword), so marks were spot-checked by hand.
+- Safety rules can miss high-risk queries: a paracetamol dose question was routed as easy and skipped the verifier (the answer was correct).
+- The verifier does not catch outdated references: an arrest-procedure answer gave the right 24-hour limit but cited CrPC s.57 (now BNSS s.58) and was scored 1.00.
 - The classifier is trained on about 128 hand-written queries; its hold-out set has only 26. Router level on the benchmark queries is not perfect: two document questions were sent to the high-risk path, which cost extra.
 - Costs are estimates from list prices. Results depend on Groq's models and rate limits at run time.
 - Not built: calibration analysis, parallel high-risk models, generated plan objects, budget prediction.
